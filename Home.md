@@ -2,6 +2,6 @@
 
 
 ## Jump right in to it,
-Start Here: [Getting Started ](Getting started)
+Start Here: [Getting Started](Getting-started)
 
 ## FAQ
